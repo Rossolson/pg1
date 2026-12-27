@@ -4,7 +4,7 @@ Introduction to Ebook #1, The Declaration of Independence
 
 Written by Michael S. Hart for the official re-release
 
-The United States Declaration of Independence was the first E-text
+The United States Declaration of Independence was the first e-text
 released by Project Gutenberg, early in 1971. The title was stored
 in an emailed instruction set which required a tape or diskpack be
 hand mounted for retrieval.  The disk pack was the size of a large
@@ -31,7 +31,7 @@ be able to easily find at this time, including "Brittain."
 
 [JT, Apr 2005: "Brittish" is spelled as in the original.]
 
-[RO, Oct 2026: Dr. Hart's original fully-justified columns of text
+[RO, Jan 2027: Dr. Hart's original fully-justified columns of text
 in the plain text version have been restored for the introduction.
 Minor text alterations were made to do so. A later refurbishing of
 this text file moved all later additions to the web-native version
