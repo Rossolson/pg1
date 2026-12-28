@@ -13,14 +13,15 @@ All of this occurred prior to the first edition published in HTML, which introdu
 
 As a tribute to the 55th anniversary of the official release date of Ebook #1, this edition eschews the later changes and brings forward the core of the original text file, applying the latest baseline standards for HTML documents, and enabling the flexibility of an accessible modern HTML file.
 
-Four choices were made to support accessibility. The text is kept in mixed case. The page is mobile-friendly with an appropriate meta tag for the viewport. The page is dark/light theme aware with a similar meta tag. The underlying HTML maintains correct document hierarchy and validation.
+Four choices were made to support accessibility. * The text is kept in mixed case. * The page is mobile-friendly with an appropriate meta tag for the viewport. * The page is dark/light theme aware with a similar meta tag. * The underlying HTML maintains correct document hierarchy and validation.
 
-The styling of the page is focused on replicating the look and feel of a text file from the 1980s. The text is rendered in a monospace font, and all lettering is the same size throughout. All heading and document structure is visually presented through additional "blank lines", although the underlying HTML uses proper landmarks for accessibility. The main body of the work, the Declaration itself, is displayed with "ragged right" (left justified) lines but a special treatment for the introduction and Transcribers Notes was both reintroduced and extended.
+The styling of the page is focused on replicating the look and feel of a text file from the 1980s. The text is rendered in a monospace font, and all lettering is the same size throughout. All heading and document structure is visually presented through additional "blank lines", although the underlying HTML uses proper landmarks for accessibility. The main body of the work, the Declaration itself, is displayed with "ragged right" (left justified) lines but the special "fully justified" treatment for the introduction and Transcribers Notes was both reintroduced and extended.
 
-One of Dr. Hart's idiosyncrasies was a penchant for manually creating fully justified blocks of text, using word choice, punctuation choices, formatting and internal spacing to have the lines of text end exactly on a chosen column (often 72). While the styling of proportional fonts in HTML make this all but automatic, he took the time and crafted certain blocks of text to this standard by hand, line by line.
+>[!NOTE]
+> One of Dr. Hart's idiosyncrasies was a penchant for manually creating _fully justified_ blocks of text, using word selection, punctuation choices, formatting and internal spacing to have the lines of text end exactly on a chosen column (often 72). While the styling of proportional fonts in HTML make this all but automatic, he took the time and crafted some blocks of text to this standard, by hand, line by line.
+> 
+> The Introduction text written by Dr. Hart for Ebook #1's re-transcription in 1993 shows this in all its glory. While it had been unmaintained during later revisions, that styling, along with small requisite changes to accommodate it, has been retained. It has also been applied to the Transcribers Notes. (Changing the Declaration to fit the form was only give a brief thought.)
 
-The Introduction text written by Dr. Hart for Ebook #1's re-transcription in 1993 shows this in all its glory. While it had been unmaintained during later revisions, that styling, along with small requisite changes to accommodate it, has been retained. It has also been applied to the Transcribers Notes. (Changing the Declaration to fit the form was only give a a brief thought.)
-
-(While the layout of the text file styling is easy to view of a tablet, laptop or desktop client, the line breaks are brought back to "normal" on smaller mobile screens.)
+While the line breaks of the text file styling is viewable on a tablet, laptop or desktop client, the line breaks are brought back to modern "normal" on smaller mobile screens.
 
 Thank you Dr. Hart. 
